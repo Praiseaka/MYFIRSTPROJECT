@@ -6,11 +6,31 @@
     <title>calculator app</title>
 </head>
 <body>
-<h1>hello world</h1>
-<h2>hello world</h2>
-<h3>hello world</h3>
-<h4>hello world</h4>
-<h5>hello world</h5>
-<h6>hello world</h6>
+    <div class = "calculator">
+        <!--Dark mode toggle-->
+        <div class="theme-toggle">
+            <span>light</span>
+            <lable class="switch">
+            </input type="checkbox" id="darkmodeToggle" />
+            <span class="slider round"></span>
+            </lable>
+            <span>dark</span>
+            </div>
+
+        <h1>calclulator</h1>
+     
+      <div class="input-group">
+        <input type="number" id=" placeholder="First number" step="any">
+        <select id="operation">
+            <option value="add">+</option>
+            <option value="sutract">-</option>
+            <option value="multiply">*</option>
+            <option value="divion">/</option>
+            <option value="power">x^y</option>
+            <option value="sqrt"> x</option>
+        </select>
+        <input type="number"  id=" num2" placeholder="sceond (ingnorn for  x)" step="any" />
+        </select>
+      </div>
 </body>
-</html> 
+</html>
