@@ -1,0 +1,16 @@
+/*=== Base Stile(Light theme)===*/
+
+* {
+    box-sizing:border-box;
+    margin:0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content : center;
+    min-height: 100vh;
+    background: #f0f2f5;
+    padding:20px;
+    transition: background 0.3, color 0.3s;
+}
