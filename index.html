@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>calculator app</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class = "calculator">
@@ -32,5 +33,22 @@
         <input type="number"  id=" num2" placeholder="sceond (ingnorn for  x)" step="any" />
         </select>
       </div>
+      <button id="caculateBtn'>Caculate</button>
+      <div id= "result">Enter numbers and press Caculate</div>
+     
+      <hr />
+
+      <div class="history-section">
+        <div class="history-header">
+            <h3>history</h3>
+            <button id="clearHistoryBtn">Clear all</button>
+        </div>
+        <ul id="historylist'>
+       <li class="history-empty">No caculations yet</li> 
+       </ul>
+    </div>
+       
+    <script src="script.js"></script>
+
 </body>
 </html>
